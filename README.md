@@ -53,7 +53,6 @@ Demographic breakdown by gender and membership tier, unit volume by product cate
 ---
 
 ## 📂 Repository Structure
-- `data/` – Raw dataset used for analysis
-- `dashboard/` – Interactive `.xlsx` Excel workbook
+- `dashboard/` – Complete Excel workbook (`.xlsx`) containing raw data, cleaned data, Pivot Tables, and interactive dashboards tabs .
 - `images/` – High-resolution screenshots of all dashboard pages
--
+  
